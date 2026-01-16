@@ -1,0 +1,42 @@
+.main__img {
+    width: 400px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 10;
+    left: 110px;
+}
+
+.main__title {
+    font-family: sans-serif;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-style: Bold;
+    font-size: 36px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(0, 0, 0, 0.951);
+}
+
+.main__text {
+    font-family: sans-serif;
+    font-style: "Regular";
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 160%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    letter-spacing: 0%;
+    color: #333333;
+}
+.main_item1{
+    position: relative;
+    top: -430px;
+    right: -170px;
+    line-height: 20px;
+    padding: 40px;
+    background: #F7ECE1;
+    border-radius: 15px;
+    width: 650px;
+    z-index: 11;
+    height: 500px;
+}
